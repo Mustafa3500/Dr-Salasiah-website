@@ -315,6 +315,12 @@ img.service-photo { width: 100%; object-fit: cover; display: block; }
 .home-lead { font-size: 1.05rem; color: var(--soft); max-width: 34rem; margin-top: 1rem; }
 .home-lead em { font-family: var(--serif); font-size: 1.3rem; color: var(--ink); }
 .home-creds { margin-top: 2rem; font-size: .78rem; color: var(--muted); max-width: 32rem; line-height: 1.6; }
+.home-video-section { padding: 5rem 0; background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.home-video-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 4rem; align-items: center; }
+.home-video-copy h2 { font-size: clamp(2rem, 3.4vw, 2.8rem); margin-bottom: 1rem; }
+.home-video-copy > p:not(.eyebrow) { color: var(--muted); max-width: 32rem; }
+.home-video-copy .service-link { display: inline-block; margin-top: 1.5rem; }
+.home-video-player { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: var(--deep); }
 .home-band { background: var(--alt); padding: 4rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .home-band-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 4rem; align-items: start; }
 .band-title { font-size: clamp(1.7rem, 2.6vw, 2.1rem); margin-bottom: .8rem; }
@@ -427,6 +433,8 @@ img.service-photo { width: 100%; object-fit: cover; display: block; }
 }
 @media (max-width: 860px) {
   .hero-grid, .facts-grid, .booking-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .home-video-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .home-video-section { padding: 3.5rem 0; }
   .video-feature { grid-template-columns: 1fr; gap: 1.5rem; }
   .hero { padding: 3.5rem 0 4.5rem; }
   .hero-photo { max-width: 460px; box-shadow: .8rem .8rem 0 var(--alt); }
