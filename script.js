@@ -62,9 +62,8 @@ if (form) form.addEventListener("submit", async (e) => {
   }
 });
 
-// Start the featured video when it enters view, and pause it when scrolled away.
-const autoplayFrame = document.querySelector("[data-autoplay-on-view]");
-if (autoplayFrame) {
+// Start featured videos when they enter view, and pause them when scrolled away.
+document.querySelectorAll("[data-autoplay-on-view]").forEach((autoplayFrame) => {
   let isVisible = false;
   let isLoaded = false;
   const sendVideoCommand = (func) => {
@@ -94,7 +93,7 @@ if (autoplayFrame) {
     isVisible = true;
     startOrResumeVideo();
   }
-}
+});
 
 // Footer year
 document.getElementById("year").textContent = new Date().getFullYear();
