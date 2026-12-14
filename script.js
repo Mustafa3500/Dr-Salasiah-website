@@ -95,5 +95,16 @@ document.querySelectorAll("[data-autoplay-on-view]").forEach((autoplayFrame) => 
   }
 });
 
+// Back-to-top button: show after scrolling down, hide near the top
+const backToTop = document.getElementById("back-to-top");
+if (backToTop) {
+  window.addEventListener("scroll", () => {
+    backToTop.style.display = window.pageYOffset > 300 ? "block" : "none";
+  });
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+}
+
 // Footer year
 document.getElementById("year").textContent = new Date().getFullYear();
