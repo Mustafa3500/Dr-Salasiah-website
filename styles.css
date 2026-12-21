@@ -532,12 +532,10 @@ img.service-photo { width: 100%; object-fit: cover; display: block; }
   .press-type, .press-meta, .press-link { grid-column: auto; grid-row: auto; }
   .press-link { justify-self: start; margin-top: .4rem; }
   .press-enquiries { margin-top: -1rem; }
+}
 
-  /* Back-to-top button responsive sizing */
-  #back-to-top {
-    bottom: 1rem !important;
-    right: 1rem !important;
-    padding: 0.6rem 1rem !important;
-    font-size: 0.75rem !important;
-  }
+/* Back-to-top button: hidden until script.js shows it after scrolling */
+#back-to-top { position: fixed; bottom: 2rem; right: 2rem; z-index: 50; display: none; }
+@media (max-width: 560px) {
+  #back-to-top { bottom: 1rem; right: 1rem; padding: .6rem 1rem; font-size: .75rem; }
 }
