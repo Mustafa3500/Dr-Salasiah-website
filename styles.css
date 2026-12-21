@@ -431,7 +431,8 @@ img.service-photo { width: 100%; object-fit: cover; display: block; }
 }
 @media (max-width: 860px) {
   .hero-grid, .facts-grid, .booking-grid { grid-template-columns: 1fr; gap: 3rem; }
-  .video-feature { grid-template-columns: 1fr; gap: 1.5rem; }
+  .video-feature { grid-template-columns: 1fr; gap: 1.5rem; margin-bottom: 2.5rem; }
+  .video-feature + .video-feature { border-top: 1px solid var(--line); padding-top: 2.5rem; }
   .hero { padding: 3.5rem 0 4.5rem; }
   .hero-photo { max-width: 460px; box-shadow: .8rem .8rem 0 var(--alt); }
   .booking-photo { max-width: 420px; }
