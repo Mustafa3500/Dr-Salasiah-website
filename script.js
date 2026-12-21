@@ -106,5 +106,14 @@ if (backToTop) {
   });
 }
 
+// Self-hosted video clips: play muted while on screen, pause when scrolled away
+document.querySelectorAll("video[data-play-on-view]").forEach((clip) => {
+  if (!("IntersectionObserver" in window)) return;
+  new IntersectionObserver(([entry]) => {
+    if (entry.isIntersecting) clip.play().catch(() => {});
+    else clip.pause();
+  }, { threshold: 0.25 }).observe(clip);
+});
+
 // Footer year
 document.getElementById("year").textContent = new Date().getFullYear();
